@@ -29,14 +29,42 @@ The connection to Galileo-tres requires VNC using display :1
 * **Microscope**: Choose `Talos` 
 * **Workflow**: Choose `SPA with quality monitor` 
 ![image](https://github.com/fjchichon/TalosArctica/assets/35064128/0347326f-60fd-46a2-bdd7-d4792da00a6d)
-* **Sample**: Fill this with your data. it will be only user in a Report
+* **Sample**: Fill this with your data. it will be the only user in a Report
 * **Voltage**: Choose `200` 
-* **Turn Lenth**: Number of sessions. Normally 1 on screening session
+* **Turn Lenth**: Number of sessions. Normally 1 for screening session
 * **Run Scipion in batch mode**: Active will automatically start Scipion project without asking. It is not recommended.
 ## Click then on `Create Project`
 
 > [!NOTE]  
 > In case the user-project-Folder was already created. click on `Skip Project Creation`
 
+## A folder on Athena Server (OffloadData) named __**DATE_USER_ID_ATLAS**__ was created
+Should we then go through the Talos and EPU. 
+On a classical screening, we will not need to fill up the second questionnaire 
+
+# EPU and Ui
+On the Talos controls you should have the microscope control on the left screen and EPU on the right
+Nevertheless, it is not unusual to find EPU on the left due to remote control.
+
+![image](https://github.com/fjchichon/TalosArctica/assets/35064128/0d39a969-b68c-42fd-8b44-a327cdffddb3)
+
+### 1. **white**: Microscope tools. Should not be touched by the users
+### 2. **yellow**: Sofware that **must** be running to use EPU and iU. TIA controls cameras, such as Velox, and FluoScreen
+### 3. **red**: iU and mostly EPU will be the software to use
+
+If those are minimized, click on the icon
+> [!WARNING]  
+> If microED or Tomography software were opened. EPU will not start as they are incompatible. 
+
+For SerialEM
+![image](https://github.com/fjchichon/TalosArctica/assets/35064128/aaa03d83-89c8-4f1e-85b3-7579193a7867)
+
+Close it first EPU will start even if the SerialEM is open but will get into conflict. 
+
+## Create ATLAS
+
+
+
+![image](https://github.com/fjchichon/TalosArctica/assets/35064128/147dca09-f7c3-43ec-9b7e-35fc897c8cbe)
 
 
