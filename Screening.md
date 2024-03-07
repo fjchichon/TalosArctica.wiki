@@ -38,9 +38,13 @@ The connection to Galileo-tres requires VNC using display :1
 > [!NOTE]  
 > In case the user-project-Folder was already created. click on `Skip Project Creation`
 
+
 ## A folder on Athena Server (OffloadData) named __**DATE_USER_ID_ATLAS**__ was created
 Should we then go through the Talos and EPU. 
 On a classical screening, we will not need to fill up the second questionnaire 
+
+> [!IMPORTANT]  
+> Data outside those system will be **NOT INCLUDED** on the **BACKUP** system
 
 # EPU and Ui
 On the Talos controls you should have the microscope control on the left screen and EPU on the right
